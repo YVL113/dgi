@@ -34,7 +34,7 @@ function withSearchMetadata(html, origin) {
     operatingSystem: 'Windows',
     url: origin,
     image,
-    description: 'A Windows desktop utility for browsing and previewing locally cached Roblox assets.',
+    description: 'A Roblox cache editor and viewer for Windows with local asset previews, replacement, and backup restoration.',
   };
   const metadata = {
     '@context': 'https://schema.org',
